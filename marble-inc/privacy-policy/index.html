@@ -15,8 +15,10 @@
   h1 { font-size: 26px; margin: 6px 0 2px; }
   .meta { font-size: 14px; opacity: .75; }
   h2 { font-size: 19px; margin-top: 30px; border-left: 4px solid #1c92d2; padding-left: 10px; }
+  h3 { font-size: 16px; margin: 20px 0 4px; }
   ul { padding-left: 22px; }
   li { margin: 6px 0; }
+  .summary { border: 1px solid #1c92d255; border-radius: 8px; padding: 4px 16px; background: #1c92d20d; }
   footer { margin-top: 44px; font-size: 13px; opacity: .7; border-top: 1px solid #8884; padding-top: 14px; }
   a { color: #106db0; }
 </style>
@@ -25,38 +27,56 @@
 <header>
   <div class="brand">MARBLE INC.</div>
   <h1>Privacy Policy</h1>
-  <div class="meta">Effective date: August 24, 2026 · Replaces the version dated August 2, 2026</div>
+  <div class="meta">Effective date: December 1, 2026 · Replaces the version dated August 24, 2026</div>
 </header>
 
 <p>Marble Inc. is a mobile game for iOS and Android developed by
 <strong>Yucel Aycicek</strong> ("we", "us"). This policy explains what data the
 game collects, why, and the choices you have. We keep it short and honest.</p>
 
+<div class="summary">
+<p><strong>In short:</strong></p>
+<ul>
+  <li>The game has no sign-up. It never asks for your name, email, phone number,
+      contacts, photos or location.</li>
+  <li>Your progress is saved in the cloud under a random, anonymous ID that the game
+      creates.</li>
+  <li>We use analytics and crash reports to improve the game, and ads to fund it.
+      On iOS, ad tracking only happens if you allow it.</li>
+  <li>You can delete your game data from inside the game: Profile → Settings.</li>
+</ul>
+</div>
+
 <h2>1. Data We Collect</h2>
 <ul>
-  <li><strong>Anonymous identifiers.</strong> A random Firebase account ID and a
-      device identifier. These are not linked to your name or email — the game has
-      no account registration.</li>
+  <li><strong>Anonymous identifiers.</strong> A random Firebase account ID (shown as
+      "Player ID" in Settings) and a device identifier for this app. They are not
+      linked to your name, email or any other personal information.</li>
   <li><strong>Game progress.</strong> Your save data (levels, upgrades, currency)
       is stored in Google Cloud Firestore so progress can be restored if you
       reinstall or change devices.</li>
-  <li><strong>Analytics events.</strong> Gameplay events (level-ups, purchases,
-      session length) via Firebase Analytics and GameAnalytics, used to improve
-      the game.</li>
+  <li><strong>Analytics events.</strong> Gameplay events (for example level-ups,
+      upgrades, purchases, session length, loading times and taps summarized per
+      half minute) via Firebase Analytics and GameAnalytics, used to improve the
+      game.</li>
   <li><strong>Crash diagnostics.</strong> Crash reports and device state at the
       time of a crash, via Firebase Crashlytics.</li>
   <li><strong>Device information.</strong> Device model, operating system version,
-      language, time zone, screen size and IP address, collected with the data above.</li>
+      language, time zone, screen size, memory and graphics hardware, and the IP
+      address seen by these services, collected with the data above.</li>
   <li><strong>Purchase history.</strong> Which in-app products you bought, so we can
-      restore them. Payment itself is processed entirely by Apple or Google —
-      we never see your payment details.</li>
-  <li><strong>Advertising identifier (with your permission).</strong> See
-      “Advertising and Tracking” below.</li>
+      deliver and restore them. Payment itself is processed entirely by Apple or
+      Google — we never see your payment details.</li>
+  <li><strong>Advertising identifier (only with your permission).</strong> See
+      section 2.</li>
 </ul>
 
 <h2>2. Advertising and Tracking</h2>
-<p>Marble Inc. shows optional rewarded ads and occasional interstitial ads,
-served through <strong>Unity LevelPlay (ironSource)</strong> mediation, which may
+<p>Marble Inc. shows optional rewarded ads (you choose to watch one in exchange for
+a free upgrade) and interstitial ads. Interstitial ads appear only between screens
+(after closing a menu or when starting a new mine), only after you have progressed
+in the game, never in the first minutes of a session, and at most once every few
+minutes. Ads are served through <strong>Unity LevelPlay (ironSource)</strong> mediation, which may
 deliver ads from partner networks including <strong>Unity Ads</strong> and
 <strong>Google AdMob</strong>. We also use the <strong>Meta (Facebook) SDK</strong>
 to measure how well our ad campaigns work (install attribution and app events).</p>
@@ -77,46 +97,89 @@ to measure how well our ad campaigns work (install attribution and app events).<
       Tracking, or reset your advertising identifier in your device settings.</li>
 </ul>
 
-<h2>3. What We Do Not Do</h2>
+<h2>3. In-Game Privacy Controls</h2>
+<p>Open the <strong>Profile</strong> screen and tap the <strong>gear button</strong>
+(top left) to open <strong>Settings</strong>:</p>
 <ul>
-  <li>We do not collect your name, email address, contacts, photos, precise
-      location, or any other sensitive personal information.</li>
+  <li><strong>Privacy Policy</strong> — opens this page.</li>
+  <li><strong>Support</strong> — opens our support page.</li>
+  <li><strong>Delete my game data</strong> — see section 8.</li>
+  <li>Your <strong>Player ID</strong> and the game version, to include if you contact
+      us.</li>
+</ul>
+
+<h2>4. Remote Configuration</h2>
+<p>Like most mobile games, Marble Inc. uses Firebase Remote Config so we can adjust
+the game without releasing a new version. The game downloads these settings; Remote
+Config itself does not collect information about you. We use it to:</p>
+<ul>
+  <li><strong>Tune the game:</strong> prices, levels, rewards and hints. Today all
+      features are available from the first launch; in the future we may reveal some
+      of them gradually as you progress, to keep the first minutes simple. This only
+      changes when a feature appears, never what it does.</li>
+  <li><strong>Adjust ads:</strong> whether rewarded and interstitial ads are shown,
+      and how often.</li>
+  <li><strong>Prompt for updates:</strong> ask you to update when a newer version is
+      required.</li>
+</ul>
+<p>Remote Config is never used to turn on data collection that needs your
+permission, to bypass a choice you made, or to hide a feature from you.</p>
+
+<h2>5. What We Do Not Do</h2>
+<ul>
+  <li>We do not collect your name, email address, phone number, contacts, photos,
+      precise location, or any other sensitive personal information.</li>
   <li>We do not sell your personal data.</li>
   <li>We do not use Facebook Login or post anything on your behalf — the Meta SDK
       is used only for ad measurement.</li>
+  <li>We do not turn on optional data collection without your permission.</li>
 </ul>
 
-<h2>4. In-App Purchases</h2>
+<h2>6. In-App Purchases</h2>
 <p>All purchases are processed by the Apple App Store or Google Play. We
 never receive your card number or billing details. For refund requests, please
 use Apple's or Google's refund process; for missing items, contact us.</p>
 
-<h2>5. Third-Party Services</h2>
+<h2>7. Third-Party Services</h2>
 <p>The game uses: Google Firebase (Analytics, Authentication, Cloud Firestore,
-Crashlytics, Remote Config), GameAnalytics, Unity LevelPlay / ironSource,
-Unity Ads, Google AdMob, Meta (Facebook) SDK, Apple App Store and Google Play
-services. Each processes data under its own privacy policy, linked above where
-relevant.</p>
+Crashlytics, Remote Config), GameAnalytics, Unity LevelPlay /
+ironSource, Unity Ads, Google AdMob, Meta (Facebook) SDK, Apple App Store and Google
+Play services. Each processes data under its own privacy policy, linked above where
+relevant. Analytics data from Firebase is also copied to our own Google Cloud
+project (BigQuery) for analysis.</p>
 
-<h2>6. Data Retention and Deletion</h2>
-<p>Save data is kept so you can return to your game. Deleting the app removes all
-locally stored data. To delete your cloud save and associated identifiers, email
-us at <a href="mailto:yucelaycicek@gmail.com">yucelaycicek@gmail.com</a> from any
-address and include your in-game profile info; we will remove the data and
-confirm.</p>
+<h2>8. Data Retention and Deletion</h2>
+<ul>
+  <li><strong>Save data</strong> is kept so you can return to your game.</li>
+  <li><strong>Analytics</strong> are kept in Google Analytics for up to 14 months and
+      in our analysis copy for as long as we need them to improve the game. They
+      contain only the anonymous identifiers described above.</li>
+  <li><strong>Delete my game data</strong> (Profile → Settings) deletes your cloud
+      save, the data stored on this device and your anonymous account. Your progress and any purchased in-game currency cannot be
+      restored afterwards. Analytics and crash reports that were already sent are
+      not deleted by this button, but they are no longer linked to a game account.
+      After deleting, close the game and open it again to start fresh.</li>
+  <li>Deleting the app removes the game's files from your device. On iOS, the
+      anonymous sign-in can remain in the device Keychain and bring your cloud save
+      back after a reinstall; use <strong>Delete my game data</strong> to remove it.</li>
+  <li>To have any remaining data deleted, including analytics, email us at
+      <a href="mailto:yucelaycicek@gmail.com">yucelaycicek@gmail.com</a> from any
+      address with the Player ID shown in Settings. We will remove the data and
+      confirm.</li>
+</ul>
 
-<h2>7. Children</h2>
+<h2>9. Children</h2>
 <p>Marble Inc. is not directed at children under 13, and we do not knowingly
 collect personal data from them. If you believe a child has provided data
 through the game, contact us and we will delete it.</p>
 
-<h2>8. Changes to This Policy</h2>
+<h2>10. Changes to This Policy</h2>
 <p>If we change this policy, the new version will be published at this address
 with an updated effective date. Meaningful changes (for example, new data types
 or new partners) will be reflected in the app's store listing privacy details
 as well.</p>
 
-<h2>9. Contact</h2>
+<h2>11. Contact</h2>
 <p>Yucel Aycicek<br>
 <a href="mailto:yucelaycicek@gmail.com">yucelaycicek@gmail.com</a></p>
 
